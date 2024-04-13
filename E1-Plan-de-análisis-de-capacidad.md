@@ -96,10 +96,10 @@ Para las pruebas locales se aprovisionará una maquina virtual que esté acorde 
 
 El entorno de pruebas será en una maquina local con las siguientes configuraciones:
 
-Memoria: 16 GB
-CPU: 2,6 GHz Intel Core i7 de seis núcleos
-OS: MacOs 13.5.2 (22G91)
-Red: Dado que se virtualizará todo en una VM está no tendrá necesidad de acceso a internet, se considera despreciable el uso de la red, a nivel de uso y latencia.
+- Memoria: 16 GB
+- CPU: 2,6 GHz Intel Core i7 de seis núcleos
+- OS: MacOs 13.5.2 (22G91)
+- Red: Dado que se virtualizará todo en una VM está no tendrá necesidad de acceso a internet, se considera despreciable el uso de la red, a - - nivel de uso y latencia.
 
 
 **Criterios de Aceptación:**
