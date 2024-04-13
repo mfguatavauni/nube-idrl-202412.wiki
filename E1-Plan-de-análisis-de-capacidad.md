@@ -92,35 +92,30 @@ Para las pruebas locales se aprovisionará una maquina virtual que esté acorde 
 
 **Entorno de Prueba:**
 
-El entorno de pruebas estará configurado de manera similar al entorno de producción, utilizando servidores virtuales y herramientas de virtualización para simular la infraestructura real. Las tecnologías que se van a usar serán:
+* El entorno de pruebas estará configurado de manera similar al entorno de producción, utilizando servidores virtuales y herramientas de virtualización para simular la infraestructura real, en este caso concreto dado que se van a realizar pruebas locales usaremos Docker como tecnología para la realización de estas.
 
-- Postgres 13
-- Redis 
-- Python 3.10 usando el framework Flask
-- Docker
+El entorno de pruebas será en una maquina local con las siguientes configuraciones:
 
-**_Limitaciones de las herramientas:_**
+Memoria: 16 GB
+CPU: 2,6 GHz Intel Core i7 de seis núcleos
+OS: MacOs 13.5.2 (22G91)
+Red: Dado que se virtualizará todo en una VM está no tendrá necesidad de acceso a internet, se considera despreciable el uso de la red, a nivel de uso y latencia.
 
-- Dado que las pruebas se van  a ejecutar usando Docker en una misma VM de forma local, los contenedores van a competir por los recursos aprovisionados dentro de esta, por lo que un exceso de procesamiento en un nodo de la arquitectura puede ser un cuello de botella para el rendimiento de los otros servicios. 
-- A nivel de red, no se espera un mayor overhead dado que se van a conectar en un red interna dentro de la misma VM.
-- Redis ofrece un almacenamiento en memoria que permite que las peticiones se hagan dentro de la misma red con latencias menores a 1 ms
-- Postgres es un motor de bases de datos bastante eficiente, sin embargo, las operaciones de escritura en DB relacionales es algo alto, además si se van a ejecutar muchas consultas en una misma petición puede ser un cuello de botella para el rendimiento general de la aplicación.
-- Flask es un framework web para python, sin embargo, es ampliamente reconocido que python a nivel de rendimiento no ofrece las mejores capacidades comparado con otros lenguajes como golang, C incluso JAVA.
-
-
-* Se realizarán pruebas en diferentes configuraciones de hardware y software para garantizar la compatibilidad con una amplia gama de dispositivos y sistemas operativos.
 
 **Criterios de Aceptación:**
 
 * Se establecerán criterios de aceptación detallados para cada aspecto de la aplicación, incluyendo tiempo de respuesta, rendimiento, seguridad y funcionalidad.
-
 * Se definirán métricas específicas para evaluar el éxito del proyecto, incluyendo la tasa de error, la disponibilidad del sistema y la satisfacción del usuario.
 
-| Criterio  | Valor|
-| ------------- | ------------- |
-| Tiempo disponible  | > 99% |
-| Tiempo de respuesta  | < 150 ms  |
-| tasa de errores (5xx)  | < 3%  |
+Para todas las pruebas a realizar durante la primera iteración, se estableceran los siguientes SLA
+
+   | SLA  | Valor|
+   | ------------- | ------------- |
+   | Tiempo disponible  | > 99% |
+   | Tiempo de respuesta promedio  | < 150 ms  |
+   | tasa de errores (5xx)  | < 3%  |
+   | Uso de cpu promedio  | < 90%  |
+   | Uso de memoria promedio  | < 90%  |
 
 **Escenarios de Prueba:**
 
