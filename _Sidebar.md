@@ -1,6 +1,6 @@
 ## Home
 * [Inicio](https://github.com/mfguatavauni/nube-idrl-202412/wiki)
 
-## Semana 2
+## Entrega Semana 2
 * [E1-Arquitectura de la aplicación](E1-Arquitectura-de-la-aplicación)
 * [E1-Plan de análisis de capacidad](E1-Plan-de-análisis-de-capacidad)
