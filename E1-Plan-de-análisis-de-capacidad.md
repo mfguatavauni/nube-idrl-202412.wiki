@@ -101,13 +101,16 @@ El entorno de pruebas será en una maquina local con las siguientes configuracio
 - OS: MacOs 13.5.2 (22G91)
 - Red: Dado que se virtualizará todo en una VM está no tendrá necesidad de acceso a internet, se considera despreciable el uso de la red, a nivel de uso y latencia.
 
+Ademas los recursos computaciones dedicados exclusivamente a la aplicación bajo pruebas serán:
+
+* Memoria: 8GB
+* CPUs: 4
+* Arquitectura: x86_64
+
 
 **Criterios de Aceptación:**
 
-* Se establecerán criterios de aceptación detallados para cada aspecto de la aplicación, incluyendo tiempo de respuesta, rendimiento, seguridad y funcionalidad.
-* Se definirán métricas específicas para evaluar el éxito del proyecto, incluyendo la tasa de error, la disponibilidad del sistema y la satisfacción del usuario.
-
-Para todas las pruebas a realizar durante la primera iteración, se estableceran los siguientes SLA
+Para todas las pruebas a realizar durante la primera iteración, se estableceran los siguientes SLA:
 
    | SLA  | Valor|
    | ------------- | ------------- |
@@ -128,6 +131,8 @@ Para todas las pruebas a realizar durante la primera iteración, se estableceran
 * Se configurará un entorno de prueba dedicado, utilizando herramientas como Docker y Kubernetes para la gestión de contenedores y la escalabilidad de la infraestructura.
 
 * Se garantizará que las herramientas de pruebas estén correctamente configuradas y optimizadas para el entorno de prueba, minimizando los tiempos de ejecución y maximizando la eficiencia de las pruebas.
+
+### Definición de escenarios de pruebas para las proxima entrega:
 
 **Escenarios Clave para Pruebas de Carga:**
 
