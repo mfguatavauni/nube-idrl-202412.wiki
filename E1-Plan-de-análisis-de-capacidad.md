@@ -132,10 +132,10 @@ Para todas las pruebas a realizar durante la primera iteración, se estableceran
 
 * Se garantizará que las herramientas de pruebas estén correctamente configuradas y optimizadas para el entorno de prueba, minimizando los tiempos de ejecución y maximizando la eficiencia de las pruebas.
 
-** Iteraciones de la implementación de las pruebas**
+**Iteraciones de la implementación de las pruebas**
 
 
-** Reporte 
+**Reporte**
 
 
 ### Definición de escenarios de pruebas para las proxima entrega:
