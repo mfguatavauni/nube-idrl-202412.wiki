@@ -67,6 +67,13 @@ La aplicación "Plataforma Web FPV Enthusiast Tour - IDRL" es una plataforma web
 
 * Las pruebas se realizarán desde computadoras locales ubicadas en las instalaciones del equipo de desarrollo. Estas computadoras estarán configuradas con las herramientas necesarias para ejecutar pruebas de interfaz de usuario y compatibilidad.
 
+Para las pruebas locales se aprovisionará una maquina virtual que esté acorde a las necesidades y que sea igual que un servidor de producción, esta maquina virtual tendrá las siguientes caracteristicas:
+
+  * **Memoria**: 8GB
+  * **CPU**: 4
+  * **Arquitectura**: x86_64
+
+
 ### 2.4. TNT (Técnicas, Niveles y Tipos) de pruebas:
 
 * Se emplearán diversas técnicas de pruebas, incluyendo pruebas funcionales, pruebas de carga y rendimiento.
@@ -85,7 +92,21 @@ La aplicación "Plataforma Web FPV Enthusiast Tour - IDRL" es una plataforma web
 
 **Entorno de Prueba:**
 
-* El entorno de pruebas estará configurado de manera similar al entorno de producción, utilizando servidores virtuales y herramientas de virtualización para simular la infraestructura real.
+El entorno de pruebas estará configurado de manera similar al entorno de producción, utilizando servidores virtuales y herramientas de virtualización para simular la infraestructura real. Las tecnologías que se van a usar serán:
+
+- Postgres 13
+- Redis 
+- Python 3.10 usando el framework Flask
+- Docker
+
+**_Limitaciones de las herramientas:_**
+
+- Dado que las pruebas se van  a ejecutar usando Docker en una misma VM de forma local, los contenedores van a competir por los recursos aprovisionados dentro de esta, por lo que un exceso de procesamiento en un nodo de la arquitectura puede ser un cuello de botella para el rendimiento de los otros servicios. 
+- A nivel de red, no se espera un mayor overhead dado que se van a conectar en un red interna dentro de la misma VM.
+- Redis ofrece un almacenamiento en memoria que permite que las peticiones se hagan dentro de la misma red con latencias menores a 1 ms
+- Postgres es un motor de bases de datos bastante eficiente, sin embargo, las operaciones de escritura en DB relacionales es algo alto, además si se van a ejecutar muchas consultas en una misma petición puede ser un cuello de botella para el rendimiento general de la aplicación.
+- Flask es un framework web para python, sin embargo, es ampliamente reconocido que python a nivel de rendimiento no ofrece las mejores capacidades comparado con otros lenguajes como golang, C incluso JAVA.
+
 
 * Se realizarán pruebas en diferentes configuraciones de hardware y software para garantizar la compatibilidad con una amplia gama de dispositivos y sistemas operativos.
 
@@ -94,6 +115,12 @@ La aplicación "Plataforma Web FPV Enthusiast Tour - IDRL" es una plataforma web
 * Se establecerán criterios de aceptación detallados para cada aspecto de la aplicación, incluyendo tiempo de respuesta, rendimiento, seguridad y funcionalidad.
 
 * Se definirán métricas específicas para evaluar el éxito del proyecto, incluyendo la tasa de error, la disponibilidad del sistema y la satisfacción del usuario.
+
+| Criterio  | Valor|
+| ------------- | ------------- |
+| Tiempo disponible  | > 99% |
+| Tiempo de respuesta  | < 150 ms  |
+| tasa de errores (5xx)  | < 3%  |
 
 **Escenarios de Prueba:**
 
@@ -110,6 +137,7 @@ La aplicación "Plataforma Web FPV Enthusiast Tour - IDRL" es una plataforma web
 **Escenarios Clave para Pruebas de Carga:**
 
 * Escenario 1: Subida masiva de videos por parte de los pilotos, simulando un alto volumen de solicitudes de subida de videos simultáneas.
+
 
 * Escenario 2: Votación simultánea de múltiples usuarios por diferentes videos, evaluando la capacidad del sistema para manejar una gran cantidad de usuarios concurrentes.
 
