@@ -66,7 +66,28 @@ La problemática principal radica en la necesidad de proporcionar una plataforma
 
 La solución esperada implica el desarrollo de una plataforma web robusta y fácil de usar que facilite la exhibición de videos de carreras de drones FPV por parte de los pilotos aficionados, permita la votación pública por parte de los espectadores y seleccione a los mejores pilotos para competir en el FPV Enthusiast Tour - IDRL. Esto no solo fomentará la participación y el compromiso dentro de la comunidad FPV en América Latina, sino que también posicionará a IDRL como un líder en la escena internacional de carreras de drones FPV.
 
-## 3. Estrategia de arquitectura
+## 3. Requerimientos
+
+Como se mencionó previamente, se requiere implementar el backend REST de la aplicación web para habilitar a los usuarios interesados en explorar la plataforma. Así, se definen las siguientes actividades:
+
+* Desarrollar y exponer un servicio REST (POST) para crear una cuenta de usuario en la aplicación. En tal registro se solicitan los campos: usuario, correo electrónico y contraseña. El correo electrónico debe ser único en la plataforma dado que este se emplea para la autenticación de los usuarios en la aplicación.
+
+* Desarrollar y exponer un servicio REST (POST) para iniciar sesión en la aplicación web, en el que se provee el correo electrónico/usuario y la contraseña con la que creó la cuenta en la aplicación. La aplicación retorna un token de sesión si el individuo se autenticó de forma correcta, de lo contrario arroja un error de autenticación y no admite el acceso a los recursos.
+
+* Desarrollar y exponer un servicio REST (GET) para listar todas las tareas de edición que pertenecen a un usuario. El servicio entrega el identificador de la tarea y el nombre del archivo original, señalando si ya se encuentra procesado o no. El usuario debe suministrar el token de autenticación para realizar dicha operación.
+
+* Desarrollar y exponer un servicio REST (POST) para subir y editar un vídeo. El usuario debe proveer el archivo que desea publicar y el token de autenticación para efectuar dicha operación. 
+El contenido será almacenado en la plataforma y en la base datos, donde se guardará la marca de tiempo que indique cuándo se cargó y el estado del proceso de edición (uploaded o processed).
+
+* Desarrollar y exponer un servicio REST (GET) para obtener la información de una tarea de edición específica. El usuario debe proveer el token de autenticación para realizar dicha operación. Además, el servicio REST (GET) debe permitir recuperar/descargar el video procesado de un usuario, suministrando una URL para el archivo consultado. En caso de que el vídeo no se encuentre editado, no contará con una URL asociada.
+
+* Desarrollar y exponer un servicio REST (DELETE) para borrar el video original y el video editado de un usuario, si y sólo si el estado del proceso indica que se halla disponible. El usuario debe proveer el identificador de la tarea y el token de autenticación para llevar a cabo dicha operación.
+
+* Despliegue de la aplicación (Docker o Máquina Virtual).
+
+* Colecciones, documentación y escenarios de pruebas en Postman.
+
+## 4. Estrategia de arquitectura
 
 * **Vista de contexto**
 
@@ -78,5 +99,12 @@ La solución esperada implica el desarrollo de una plataforma web robusta y fác
 
 
 * **Vista de despliegue**
+
+## 5. Control de cambios
+
+| ID | Tipo | Cambio | Impacto | Decisión |
+|---|-------|--------|---------|----------|
+| **C1** | Tecnología | Implementación de servicios REST para la interacción con aplicaciones móviles. | Requiere ajustes en la estructura de la API y en las rutas de la aplicación web. | Utilizar un framework como Flask desarrollar la API REST. |
+
 
 
