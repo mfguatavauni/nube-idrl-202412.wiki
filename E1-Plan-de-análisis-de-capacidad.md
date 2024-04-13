@@ -63,17 +63,17 @@ La aplicación "Plataforma Web FPV Enthusiast Tour - IDRL" es una plataforma web
 
 ### 2.3.2. Recursos Computacionales:
 
-* Se utilizarán servidores de prueba con capacidades similares a los servidores de producción para simular la carga y el rendimiento esperado de la aplicación.
+* Se utilizarán instancias de máquinas virtuales en Google Cloud Platform (GCP) para alojar el backend de la aplicación. Estas instancias serán configuradas de manera similar a los servidores de producción para garantizar resultados realistas durante las pruebas de carga y rendimiento.
 
-* Además, se dispondrá de computadoras de escritorio y dispositivos móviles para realizar pruebas de interfaz de usuario y compatibilidad.
+* Las pruebas se realizarán desde computadoras locales ubicadas en las instalaciones del equipo de desarrollo. Estas computadoras estarán configuradas con las herramientas necesarias para ejecutar pruebas de interfaz de usuario y compatibilidad.
 
 ### 2.4. TNT (Técnicas, Niveles y Tipos) de pruebas:
 
-* Se emplearán diversas técnicas de pruebas, incluyendo pruebas funcionales, pruebas de carga y rendimiento, pruebas de seguridad y pruebas de compatibilidad.
+* Se emplearán diversas técnicas de pruebas, incluyendo pruebas funcionales, pruebas de carga y rendimiento.
 
-* Los niveles de pruebas abarcarán desde pruebas unitarias y de integración hasta pruebas de sistema y aceptación del usuario.
+* Los niveles de pruebas abarcarán desde pruebas unitarias y de integración hasta pruebas de sistema.
 
-* Los tipos de pruebas incluirán pruebas manuales y pruebas automatizadas, utilizando herramientas como JMeter, Selenium y herramientas de seguridad especializadas.
+* Los tipos de pruebas incluirán pruebas manuales y pruebas automatizadas, utilizando herramientas como JMeter.
 
 ### 2.5. Distribución de Esfuerzo:
 
@@ -85,31 +85,36 @@ La aplicación "Plataforma Web FPV Enthusiast Tour - IDRL" es una plataforma web
 
 **Entorno de Prueba:**
 
-El entorno de pruebas estará configurado de manera similar al entorno de producción, utilizando servidores virtuales y herramientas de virtualización para simular la infraestructura real.
+* El entorno de pruebas estará configurado de manera similar al entorno de producción, utilizando servidores virtuales y herramientas de virtualización para simular la infraestructura real.
 
-Se realizarán pruebas en diferentes configuraciones de hardware y software para garantizar la compatibilidad con una amplia gama de dispositivos y sistemas operativos.
+* Se realizarán pruebas en diferentes configuraciones de hardware y software para garantizar la compatibilidad con una amplia gama de dispositivos y sistemas operativos.
 
 **Criterios de Aceptación:**
 
-Se establecerán criterios de aceptación detallados para cada aspecto de la aplicación, incluyendo tiempo de respuesta, rendimiento, seguridad y funcionalidad.
-Se definirán métricas específicas para evaluar el éxito del proyecto, incluyendo la tasa de error, la disponibilidad del sistema y la satisfacción del usuario.
+* Se establecerán criterios de aceptación detallados para cada aspecto de la aplicación, incluyendo tiempo de respuesta, rendimiento, seguridad y funcionalidad.
+
+* Se definirán métricas específicas para evaluar el éxito del proyecto, incluyendo la tasa de error, la disponibilidad del sistema y la satisfacción del usuario.
 
 **Escenarios de Prueba:**
 
-Se identificarán y documentarán escenarios clave de uso de la aplicación, incluyendo la subida de videos, la votación de usuarios y la gestión de perfiles de usuario.
-Se desarrollarán casos de prueba detallados para cada escenario, cubriendo todas las posibles interacciones y situaciones de uso.
+* Se identificarán y documentarán escenarios clave de uso de la aplicación, incluyendo la subida de videos, la votación de usuarios y la gestión de perfiles de usuario.
+
+* Se desarrollarán casos de prueba detallados para cada escenario, cubriendo todas las posibles interacciones y situaciones de uso.
 
 **Parámetros de Configuración:**
 
-Se configurará un entorno de prueba dedicado, utilizando herramientas como Docker y Kubernetes para la gestión de contenedores y la escalabilidad de la infraestructura.
-Se garantizará que las herramientas de pruebas estén correctamente configuradas y optimizadas para el entorno de prueba, minimizando los tiempos de ejecución y maximizando la eficiencia de las pruebas.
+* Se configurará un entorno de prueba dedicado, utilizando herramientas como Docker y Kubernetes para la gestión de contenedores y la escalabilidad de la infraestructura.
+
+* Se garantizará que las herramientas de pruebas estén correctamente configuradas y optimizadas para el entorno de prueba, minimizando los tiempos de ejecución y maximizando la eficiencia de las pruebas.
 
 **Escenarios Clave para Pruebas de Carga:**
 
-Escenario 1: Subida masiva de videos por parte de los pilotos, simulando un alto volumen de solicitudes de subida de videos simultáneas.
-Escenario 2: Votación simultánea de múltiples usuarios por diferentes videos, evaluando la capacidad del sistema para manejar una gran cantidad de usuarios concurrentes.
+* Escenario 1: Subida masiva de videos por parte de los pilotos, simulando un alto volumen de solicitudes de subida de videos simultáneas.
+
+* Escenario 2: Votación simultánea de múltiples usuarios por diferentes videos, evaluando la capacidad del sistema para manejar una gran cantidad de usuarios concurrentes.
 
 **Herramienta para Pruebas de Carga:**
 
-Se empleará JMeter para las pruebas de carga, utilizando sus capacidades de scripting y análisis de resultados para evaluar el rendimiento del sistema.
-La infraestructura de pruebas se dimensionará en función de los requisitos de JMeter y el plan de pruebas establecido, asegurando que haya suficientes recursos disponibles para simular la carga esperada.
+* Se empleará JMeter para las pruebas de carga, utilizando sus capacidades de scripting y análisis de resultados para evaluar el rendimiento del sistema.
+
+* La infraestructura de pruebas se dimensionará en función de los requisitos de JMeter y el plan de pruebas establecido, asegurando que haya suficientes recursos disponibles para simular la carga esperada.
