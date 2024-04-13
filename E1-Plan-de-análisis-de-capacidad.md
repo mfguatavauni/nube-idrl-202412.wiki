@@ -88,7 +88,7 @@ Para las pruebas locales se aprovisionará una maquina virtual que esté acorde 
 
 * Se asignará tiempo y recursos adicionales para la ejecución de pruebas de carga y rendimiento en etapas clave del desarrollo, como la implementación de nuevas funcionalidades o la preparación para el lanzamiento.
 
-* Para responder a las preguntas:
+### Para responder a las preguntas:
 
 **Entorno de Prueba:**
 
@@ -131,6 +131,12 @@ Para todas las pruebas a realizar durante la primera iteración, se estableceran
 * Se configurará un entorno de prueba dedicado, utilizando herramientas como Docker y Kubernetes para la gestión de contenedores y la escalabilidad de la infraestructura.
 
 * Se garantizará que las herramientas de pruebas estén correctamente configuradas y optimizadas para el entorno de prueba, minimizando los tiempos de ejecución y maximizando la eficiencia de las pruebas.
+
+** Iteraciones de la implementación de las pruebas**
+
+
+** Reporte 
+
 
 ### Definición de escenarios de pruebas para las proxima entrega:
 
