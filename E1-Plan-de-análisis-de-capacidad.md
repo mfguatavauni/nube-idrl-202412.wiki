@@ -115,27 +115,40 @@ Para todas las pruebas a realizar durante la primera iteración, se estableceran
    | SLA  | Valor|
    | ------------- | ------------- |
    | Tiempo disponible  | > 99% |
-   | Tiempo de respuesta promedio  | < 150 ms  |
+   | Tiempo de respuesta promedio  | < 300 ms  |
    | tasa de errores (5xx)  | < 3%  |
    | Uso de cpu promedio  | < 90%  |
    | Uso de memoria promedio  | < 90%  |
 
-**Escenarios de Prueba:**
+### **Escenarios de Prueba:**
 
 * Se identificarán y documentarán escenarios clave de uso de la aplicación, incluyendo la subida de videos, la votación de usuarios y la gestión de perfiles de usuario.
 
 * Se desarrollarán casos de prueba detallados para cada escenario, cubriendo todas las posibles interacciones y situaciones de uso.
 
+**Escenario 1**
+
+Para este primer escenario se comprobará como actual el sistema cuando la cantidad de usuarios supera la carga normal de la aplicación, por lo que se buscará un throughput 3x el normal.
+Este escenario se ejecutará usando el servicio de add-task, el cual permite subir un video de forma asincrona por parte de un usuario
+
+**Metricas a revisar:**:
+
+  - Latencia
+  - Errores
+
+**Datos de pruebas:**
+
+Durante la prueba se hará uso de un video corto de 15s y se utilizará un usuario de prueba ya registrado y logueado correctamente en el sistema
+
+
 **Parámetros de Configuración:**
 
-* Se configurará un entorno de prueba dedicado, utilizando herramientas como Docker y Kubernetes para la gestión de contenedores y la escalabilidad de la infraestructura.
+Para la prueba se tendrán los siguientes parametros de configuración:
 
-* Se garantizará que las herramientas de pruebas estén correctamente configuradas y optimizadas para el entorno de prueba, minimizando los tiempos de ejecución y maximizando la eficiencia de las pruebas.
+- Loop Count: 10
+- Number of Threads (users): 18000  -> Equivalente a 300 usuarios concurrentes por segundo
+- Ramp-up period: 60
 
-**Iteraciones de la implementación de las pruebas**
-
-
-**Reporte**
 
 
 ### Definición de escenarios de pruebas para las proxima entrega:
