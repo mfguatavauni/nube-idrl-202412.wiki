@@ -91,6 +91,7 @@ El contenido será almacenado en la plataforma y en la base datos, donde se guar
 
 * **Vista de contexto**
 
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/14cb8490-a159-4b6f-88ce-1670c69dc341)
 
 * **Vista funcional**
 
