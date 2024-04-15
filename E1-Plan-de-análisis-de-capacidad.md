@@ -25,6 +25,9 @@ La aplicación "Plataforma Web FPV Enthusiast Tour - IDRL" es una plataforma web
 
 ### 1.6. Diagrama de Contexto:
 
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/d907f1fd-4a06-40e1-a0f9-bad2e2a20ce4)
+
+
 ### 1.7. Modelo de Datos:
 
 ### 1.8. Modelo de GUI:
