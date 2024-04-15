@@ -21,17 +21,6 @@ La aplicación "Plataforma Web FPV Enthusiast Tour - IDRL" es una plataforma web
 * Sistema de votación pública
 * Selección de los mejores pilotos basada en votos del público
 
-### 1.5. Diagrama de Arquitectura:
-
-### 1.6. Diagrama de Contexto:
-
-![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/d907f1fd-4a06-40e1-a0f9-bad2e2a20ce4)
-
-
-### 1.7. Modelo de Datos:
-
-### 1.8. Modelo de GUI:
-
 ## 2. Contexto de la estrategia de pruebas
 
 ### 2.1. Objetivos:
