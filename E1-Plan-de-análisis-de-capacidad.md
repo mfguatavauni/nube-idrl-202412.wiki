@@ -141,7 +141,29 @@ Para la prueba se tendrán los siguientes parametros de configuración:
 - Number of Threads (users): 18000  -> Equivalente a 300 usuarios concurrentes por segundo
 - Ramp-up period: 60
 
+**Escenario 2:** 
 
+Para este escenario, se evaluará la capacidad del sistema para manejar una gran cantidad de usuarios concurrentes votando por diferentes videos de forma simultánea. Esto permitirá determinar cómo responde el sistema bajo una carga de trabajo intensiva durante el proceso de votación.
+
+**Métricas a Revisar:**
+
+* Tiempo de respuesta de la votación
+* Tasa de éxito de las votaciones
+* Errores de votación
+
+**Datos de Pruebas:**
+
+Durante la prueba, se utilizarán múltiples usuarios de prueba previamente registrados y autenticados en el sistema. Cada usuario realizará votaciones en diferentes videos de forma simultánea.
+
+**Parámetros de Configuración:**
+
+Para la prueba, se utilizarán los siguientes parámetros de configuración en JMeter:
+
+* Loop Count: 10
+* Number of Threads (usuarios): 500 -> Equivalente a 500 usuarios concurrentes
+* Ramp-up period: 30 segundos
+
+Con estos parámetros, se simulará una situación en la que 500 usuarios concurrentes realizan votaciones en diferentes videos durante un periodo de tiempo de 10 iteraciones. Esto generará una carga significativa en el sistema, permitiendo evaluar su capacidad para manejar la votación simultánea de múltiples usuarios.
 
 ### Definición de escenarios de pruebas para las proxima entrega:
 
