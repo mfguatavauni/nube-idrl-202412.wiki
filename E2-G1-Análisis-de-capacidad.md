@@ -120,6 +120,8 @@ Para todas las pruebas a realizar durante la primera iteración, se estableceran
 
 ## Escenario 1
 
+**Definición del escenario de prueba:**
+
 Este escenario buscaba tener una aproximación a lo que la infraestructura actual en GCP puede procesar en condiciones normales
 
 **Métricas a Revisar:**
@@ -141,22 +143,29 @@ Para la prueba, se utilizarán los siguientes parámetros de configuración en J
 
 ![Captura de pantalla 2024-04-21 a la(s) 5 18 41 p m](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/0fdc7dd9-2cc9-4182-b43e-76a316f27af0)
 
-Análisis de resultados:
+**Análisis de resultados:** 
+
 * Se procesan 100 solicitudes con un porcentaje de error del 1%.
 * El throughput de nuestra infraestructura es de 11.8 solicitudes por minuto
 * El consumo de recursos esta sobre el 80% en los componentes
 * El worker es el compomente con mayor consumo de recursos presentando picos de consumo.
 * Con el aumento de request el response aumento.
 
-Resultados
+**Resultados** 
+
 ![Captura de pantalla 2024-04-21 a la(s) 5 18 02 p m](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/7c7e3f0d-fdcc-4ba5-938e-84aec65ac7cc)
 
 
-capturas de las métricas
+**capturas de las métricas**
+
 ![Capture](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/21c32d2f-da3b-4aaa-8789-05c8b68aedff)
 
 
+**Herramienta para Pruebas de Carga:**
 
+* Se empleará JMeter para las pruebas de carga, utilizando sus capacidades de scripting y análisis de resultados para evaluar el rendimiento del sistema.
+
+* La infraestructura de pruebas se dimensionará en función de los requisitos de JMeter y el plan de pruebas establecido, asegurando que haya suficientes recursos disponibles para simular la carga esperada.
 
 ## Escenario 2: 
 
@@ -183,6 +192,14 @@ Ramp-Up Steps Count: 10
 Hold Target Rate Time (min): 5
 
 Con estos parámetros, se simulará una situación en la que 3 usuarios concurrentes realizan cargue de video durante un periodo de tiempo de 1 minuto y cada minuto adicional se le sumaran 3 usuarios mas hasta degredar el sistema totalmente. Esto generará una carga significativa en el sistema, permitiendo evaluar su capacidad para manejar el cargue de videos simultáneamente en forma incremental.
+
+**Análisis de resultados:**
+
+* Se procesan 3 solicitudes por minuto con un incremento cada minuto de 3 solicitudes al llegar a 18 solicitudes el degrado de la aplicaicon es total, podemos decir que hasta 15 solicitudes el sistema es capaz de manejar la carga ya despues colapasa.
+* El throughput de nuestra infraestructura es de 14.3 solicitudes por minuto
+* El consumo de recursos esta sobre el 80% en los componentes
+* El worker es el compomente con mayor consumo de recursos presentando picos de consumo.
+* Con el aumento de request el response aumento.
 
 ### Evidencias
 
