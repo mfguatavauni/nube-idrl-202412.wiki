@@ -118,16 +118,18 @@ Para todas las pruebas a realizar durante la primera iteración, se estableceran
 
 * Se desarrollarán casos de prueba detallados para cada escenario, cubriendo todas las posibles interacciones y situaciones de uso.
 
-**Escenario 1**
+## Escenario 1
 
 # Miguel
 
 
-**Escenario 2:** 
+## Escenario 2: 
+
+**Definicion del escenario de prueba:**
 
 Para este escenario, se evaluará la capacidad del sistema para manejar una gran cantidad de usuarios concurrentes de forma incremental hasta degradar totalmente el sistema realizando las peticiones de subida de videos de forma simultánea. Esto permitirá determinar cómo responde el sistema bajo una carga de trabajo intensiva durante el proceso de cargue de videos de forma incremental o escalonada.
 
-Métricas a Revisar:
+**Métricas a Revisar:**
 
 Tiempo de respuesta de la votación
 Tasa de éxito de las votaciones
@@ -136,7 +138,7 @@ Datos de Pruebas:
 
 Durante la prueba, se utilizarán múltiples usuarios de prueba previamente registrados y autenticados en el sistema. Cada usuario realizará cargue de videos de forma simultánea e incremental.
 
-Parámetros de Configuración:
+**Parámetros de Configuración:**
 
 Para la prueba, se utilizarán los siguientes parámetros de configuración en JMeter:
 
@@ -160,30 +162,6 @@ Se adiciona un video en la seccion de sustentacion de video de la semana.
 ![Captura de pantalla 2024-04-21 a la(s) 4 54 41 p m](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/1a9deaaf-5d64-4895-ae02-d968fd752856)
 
 ![Captura de pantalla 2024-04-21 a la(s) 4 55 27 p m](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/2592cbec-a04d-448b-91a5-1fcf307614d2)
-
-
-**Datos de Pruebas:**
-
-Durante la prueba, se utilizarán múltiples usuarios de prueba previamente registrados y autenticados en el sistema. Cada usuario realizará votaciones en diferentes videos de forma simultánea.
-
-**Parámetros de Configuración:**
-
-Para la prueba, se utilizarán los siguientes parámetros de configuración en JMeter:
-
-* Loop Count: 10
-* Number of Threads (usuarios): 500 -> Equivalente a 500 usuarios concurrentes
-* Ramp-up period: 30 segundos
-
-Con estos parámetros, se simulará una situación en la que 500 usuarios concurrentes realizan votaciones en diferentes videos durante un periodo de tiempo de 10 iteraciones. Esto generará una carga significativa en el sistema, permitiendo evaluar su capacidad para manejar la votación simultánea de múltiples usuarios.
-
-### Definición de escenarios de pruebas para las proxima entrega:
-
-**Escenarios Clave para Pruebas de Carga:**
-
-* Escenario 1: Subida masiva de videos por parte de los pilotos, simulando un alto volumen de solicitudes de subida de videos simultáneas.
-
-
-* Escenario 2: Votación simultánea de múltiples usuarios por diferentes videos, evaluando la capacidad del sistema para manejar una gran cantidad de usuarios concurrentes.
 
 **Herramienta para Pruebas de Carga:**
 
