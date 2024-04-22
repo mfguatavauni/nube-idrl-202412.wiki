@@ -120,12 +120,43 @@ Para todas las pruebas a realizar durante la primera iteración, se estableceran
 
 ## Escenario 1
 
-# Miguel
+Este escenario buscaba tener una aproximación a lo que la infraestructura actual en GCP puede procesar en condiciones normales
+
+**Métricas a Revisar:**
+
+Tiempo de respuesta de la votación
+Tasa de éxito de las votaciones
+Errores de votación
+Datos de Pruebas:
+
+Durante la prueba, se realizara en el envio de 5 peticiones aproximadas por segundo esperando que sea la capacidad que puede procesar.
+
+**Parámetros de Configuración:**
+
+Para la prueba, se utilizarán los siguientes parámetros de configuración en JMeter:
+
+Number of threas(Users): 100
+Ramp-Up (Seconds): 60
+Loop count 1
+
+![Captura de pantalla 2024-04-21 a la(s) 5 18 41 p m](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/0fdc7dd9-2cc9-4182-b43e-76a316f27af0)
+
+Análisis de resultados:
+* Se procesan 100 solicitudes con un porcentaje de error del 1%.
+* El throughput de nuestra infraestructura es de 11.8 solicitudes por minuto
+* El consumo de recursos esta sobre el 80% en los componentes
+* El worker es el compomente con mayor consumo de recursos presentando picos de consumo.
+* Con el aumento de request el response aumento.
+
+capturas de las metricas
+![Capture](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/21c32d2f-da3b-4aaa-8789-05c8b68aedff)
+
+
 
 
 ## Escenario 2: 
 
-**Definicion del escenario de prueba:**
+**Definición del escenario de prueba:**
 
 Para este escenario, se evaluará la capacidad del sistema para manejar una gran cantidad de usuarios concurrentes de forma incremental hasta degradar totalmente el sistema realizando las peticiones de subida de videos de forma simultánea. Esto permitirá determinar cómo responde el sistema bajo una carga de trabajo intensiva durante el proceso de cargue de videos de forma incremental o escalonada.
 
