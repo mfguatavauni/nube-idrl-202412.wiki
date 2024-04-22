@@ -4,7 +4,7 @@
 
 ## Escenario de Pruebas 1:
 
-[Video]()
+[Video](https://youtu.be/z92zpN4UHsg)
 
 ![Captura de pantalla 2024-04-21 a la(s) 5 18 41 p m](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/9597635c-34fe-4332-b651-a96e36037b07)
 
