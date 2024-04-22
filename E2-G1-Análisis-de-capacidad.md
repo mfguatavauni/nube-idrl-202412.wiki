@@ -148,7 +148,11 @@ Análisis de resultados:
 * El worker es el compomente con mayor consumo de recursos presentando picos de consumo.
 * Con el aumento de request el response aumento.
 
-capturas de las metricas
+Resultados
+![Captura de pantalla 2024-04-21 a la(s) 5 18 02 p m](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/7c7e3f0d-fdcc-4ba5-938e-84aec65ac7cc)
+
+
+capturas de las métricas
 ![Capture](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/21c32d2f-da3b-4aaa-8789-05c8b68aedff)
 
 
