@@ -135,9 +135,9 @@ Durante la prueba, se realizara en el envio de 5 peticiones aproximadas por segu
 
 Para la prueba, se utilizarán los siguientes parámetros de configuración en JMeter:
 
-Number of threas(Users): 100
-Ramp-Up (Seconds): 60
-Loop count 1
+* Number of threas(Users): 100
+* Ramp-Up (Seconds): 60
+* Loop count 1
 
 ![Captura de pantalla 2024-04-21 a la(s) 5 18 41 p m](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/0fdc7dd9-2cc9-4182-b43e-76a316f27af0)
 
