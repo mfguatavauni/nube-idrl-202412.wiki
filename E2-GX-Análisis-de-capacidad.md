@@ -125,7 +125,42 @@ Para todas las pruebas a realizar durante la primera iteración, se estableceran
 
 **Escenario 2:** 
 
-# John
+Para este escenario, se evaluará la capacidad del sistema para manejar una gran cantidad de usuarios concurrentes de forma incremental hasta degradar totalmente el sistema realizando las peticiones de subida de videos de forma simultánea. Esto permitirá determinar cómo responde el sistema bajo una carga de trabajo intensiva durante el proceso de cargue de videos de forma incremental o escalonada.
+
+Métricas a Revisar:
+
+Tiempo de respuesta de la votación
+Tasa de éxito de las votaciones
+Errores de votación
+Datos de Pruebas:
+
+Durante la prueba, se utilizarán múltiples usuarios de prueba previamente registrados y autenticados en el sistema. Cada usuario realizará cargue de videos de forma simultánea e incremental.
+
+Parámetros de Configuración:
+
+Para la prueba, se utilizarán los siguientes parámetros de configuración en JMeter:
+
+Target Concurrency: 30
+Ramp Up Time (min): 10
+Ramp-Up Steps Count: 10
+Hold Target Rate Time (min): 5
+
+Con estos parámetros, se simulará una situación en la que 3 usuarios concurrentes realizan cargue de video durante un periodo de tiempo de 1 minuto y cada minuto adicional se le sumaran 3 usuarios mas hasta degredar el sistema totalmente. Esto generará una carga significativa en el sistema, permitiendo evaluar su capacidad para manejar el cargue de videos simultáneamente en forma incremental.
+
+### Evidencias
+
+Se adiciona un video en la seccion de sustentacion de video de la semana.
+
+![Captura de pantalla 2024-04-21 a la(s) 4 54 15 p m](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/13e95e1e-8b34-4868-9519-be458e13feeb)
+
+![Captura de pantalla 2024-04-21 a la(s) 4 54 27 p m](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/74a97117-3ffe-42fc-82d6-6027fb3476e4)
+
+![Captura de pantalla 2024-04-21 a la(s) 4 54 32 p m](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/183736e3-0c91-40f8-80d7-15f1f9946814)
+
+![Captura de pantalla 2024-04-21 a la(s) 4 54 41 p m](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/1a9deaaf-5d64-4895-ae02-d968fd752856)
+
+![Captura de pantalla 2024-04-21 a la(s) 4 55 27 p m](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/2592cbec-a04d-448b-91a5-1fcf307614d2)
+
 
 **Datos de Pruebas:**
 
