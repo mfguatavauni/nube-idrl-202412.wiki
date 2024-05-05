@@ -89,7 +89,7 @@ El contenido será almacenado en la plataforma y en la base datos, donde se guar
 
 * **Vista de contexto**
 
-![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/a2706c2f-7f4b-49f0-bdbc-399f49701306)
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/342918a1-d4c9-43cd-9c54-686efd85b186)
 
 * **Vista funcional**
 
@@ -101,7 +101,7 @@ El contenido será almacenado en la plataforma y en la base datos, donde se guar
 
 * **Vista de despliegue**
 
-![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/9a5db572-801a-4329-8846-759ce03d6f86)
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/cc222790-9131-4542-9c61-0de603fe2282)
 
 ## 5. Control de cambios
 
