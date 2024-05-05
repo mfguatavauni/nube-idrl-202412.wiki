@@ -109,6 +109,6 @@ El contenido será almacenado en la plataforma y en la base datos, donde se guar
 |---|-------|--------|---------|----------|
 | **C1** | Tecnología | Implementación de servicios REST. | Requiere ajustes en la estructura de la API y en las rutas de la aplicación web. | Utilizar un framework como Flask desarrollar la API REST. |
 | **C2** | Tecnología | Implementación de servicios REST en la nube. | Despliegue de la aplicación en la nube servicio de GCP. | Alogar la API REST en servicio de CGP en la nube. |
-| **C3** | Tecnología | Implementación de servicios REST en la nube. | Aplicación de escalabilidad en la capa web. | Crear los componentes necesarion para la escalabilidad progresiva y bajo demanda en la capa web. |
+| **C3** | Tecnología | Adopción de escalabilidad en la capa web. | Aplicación de escalabilidad en la capa web. | Crear los componentes necesarion para la escalabilidad progresiva y bajo demanda en la capa web. |
 
 
