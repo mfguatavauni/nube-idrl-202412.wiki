@@ -155,7 +155,7 @@ Con estos parámetros, se simulará una situación en la que 3 usuarios concurre
 * El worker es el compomente con mayor consumo de recursos presentando picos de consumo.
 * Con el aumento de request el response aumento.
 
-### Evidencias
+**Evidencias**
 
 
 ### Herramienta para Pruebas de Carga:
