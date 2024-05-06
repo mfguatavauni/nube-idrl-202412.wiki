@@ -122,6 +122,42 @@ Para todas las pruebas a realizar durante la primera iteración, se estableceran
 
 ## Escenario 2
 
+**Definición del escenario de prueba:**
+
+Para este escenario, se evaluará la capacidad del sistema para manejar una gran cantidad de usuarios concurrentes de forma incremental hasta degradar totalmente el sistema realizando las peticiones de subida de videos de forma simultánea. Esto permitirá determinar cómo responde el sistema bajo una carga de trabajo intensiva durante el proceso de cargue de videos de forma incremental o escalonada.
+
+**Métricas a Revisar:**
+
+Tiempo de respuesta
+Tasa de éxito
+Errores
+
+Datos de Pruebas:
+
+Durante la prueba, se utilizarán múltiples usuarios de prueba previamente registrados y autenticados en el sistema. Cada usuario realizará cargue de videos de forma simultánea e incremental.
+
+**Parámetros de Configuración:**
+
+Para la prueba, se utilizarán los siguientes parámetros de configuración en JMeter:
+
+Target Concurrency: 30
+Ramp Up Time (min): 10
+Ramp-Up Steps Count: 10
+Hold Target Rate Time (min): 5
+
+Con estos parámetros, se simulará una situación en la que 3 usuarios concurrentes realizan cargue de video durante un periodo de tiempo de 1 minuto y cada minuto adicional se le sumaran 3 usuarios mas hasta degredar el sistema totalmente. Esto generará una carga significativa en el sistema, permitiendo evaluar su capacidad para manejar el cargue de videos simultáneamente en forma incremental.
+
+**Análisis de resultados:**
+
+* Se procesan 3 solicitudes por minuto con un incremento cada minuto de 3 solicitudes al llegar a 18 solicitudes el degrado de la aplicaicon es total, podemos decir que hasta 15 solicitudes el sistema es capaz de manejar la carga ya despues colapasa.
+* El throughput de nuestra infraestructura es de 14.3 solicitudes por minuto
+* El consumo de recursos esta sobre el 80% en los componentes
+* El worker es el compomente con mayor consumo de recursos presentando picos de consumo.
+* Con el aumento de request el response aumento.
+
+### Evidencias
+
+
 ### Herramienta para Pruebas de Carga:
 
 * Se empleará JMeter para las pruebas de carga, utilizando sus capacidades de scripting y análisis de resultados para evaluar el rendimiento del sistema.
