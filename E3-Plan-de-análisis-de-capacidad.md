@@ -157,6 +157,13 @@ Con estos parámetros, se simulará una situación en la que 3 usuarios concurre
 
 **Evidencias**
 
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/9f429727-e0e4-4b62-8751-af5ba3b0a777)
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/329f6ee4-eab6-41fb-a21a-0f948e635a19)
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/10586b9a-62eb-477e-8270-444c4da08dcf)
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/b5de65df-b74b-474e-a31a-f008c9cfa24f)
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/b42b2d15-3844-47ba-84d7-cc9e2213e255)
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/1863f855-d44b-42f2-ae3f-a48c83332f57)
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/71977d31-cd54-46dd-9d77-3b365ff5f073)
 
 ### Herramienta para Pruebas de Carga:
 
