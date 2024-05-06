@@ -119,6 +119,34 @@ Para todas las pruebas a realizar durante la primera iteración, se estableceran
 * Se desarrollarán casos de prueba detallados para cada escenario, cubriendo todas las posibles interacciones y situaciones de uso.
 
 ## Escenario 1
+**Definición del escenario de prueba:**
+Este escenario buscaba tener una aproximación a lo que la infraestructura actual en GCP puede procesar en condiciones normales 80% de CPU, supervisando la escalabilidad sobre un escesario incremental de solicitudes.
+
+**Métricas a Revisar:**
+Respuesta consistente por carga de solicitudes Vs CPS
+Escalamiento por uso de CPU 
+Cantidad de usuarios concurrentes
+
+
+**Parámetros de Configuración:**
+Para la prueba, se utilizarán los siguientes parámetros de configuración en JMeter:
+
+Number of threads: 100
+Ramp-up period (Second): 60
+Loop: 1
+
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/734251a0-e5bc-4b43-9dac-bd4ba109e82d)
+
+
+**Análisis de resultados:**
+Se identitica que a medida que la carga aumenta efectivamente GCP sube la cantidad instancias requeridas para procesar las solicitudes
+* El sistema es consitente a los tiempos de procesamiento y respuesta solicitudes.
+* Aumento de usuarios cargando solicitudes aumenta a una segunda instancia, sobre uso y procesamiento consistente.
+
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/eff2e797-9191-472c-b3fc-22a2fcd87f6e)
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/bea3b706-e0bc-43b1-8c48-c58f9d350bb3)
+
+
 
 ## Escenario 2
 
