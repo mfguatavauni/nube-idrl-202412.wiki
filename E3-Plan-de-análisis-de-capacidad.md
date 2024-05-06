@@ -112,4 +112,18 @@ Para todas las pruebas a realizar durante la primera iteración, se estableceran
    | Uso de cpu promedio  | < 90%  |
    | Uso de memoria promedio  | < 90%  |
 
-### **Escenarios de Prueba:**
+### Escenarios de Prueba:
+
+* Se identificarán y documentarán escenarios clave de uso de la aplicación, incluyendo la subida de videos, la votación de usuarios y la gestión de perfiles de usuario.
+
+* Se desarrollarán casos de prueba detallados para cada escenario, cubriendo todas las posibles interacciones y situaciones de uso.
+
+## Escenario 1
+
+## Escenario 2
+
+### Herramienta para Pruebas de Carga:
+
+* Se empleará JMeter para las pruebas de carga, utilizando sus capacidades de scripting y análisis de resultados para evaluar el rendimiento del sistema.
+
+* La infraestructura de pruebas se dimensionará en función de los requisitos de JMeter y el plan de pruebas establecido, asegurando que haya suficientes recursos disponibles para simular la carga esperada.
