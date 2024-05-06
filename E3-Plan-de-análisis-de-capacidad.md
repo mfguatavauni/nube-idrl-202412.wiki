@@ -177,21 +177,19 @@ Con estos parámetros, se simulará una situación en la que 3 usuarios concurre
 
 **Análisis de resultados:**
 
-* Se procesan 3 solicitudes por minuto con un incremento cada minuto de 3 solicitudes al llegar a 18 solicitudes el degrado de la aplicaicon es total, podemos decir que hasta 15 solicitudes el sistema es capaz de manejar la carga ya despues colapasa.
-* El throughput de nuestra infraestructura es de 14.3 solicitudes por minuto
-* El consumo de recursos esta sobre el 80% en los componentes
-* El worker es el compomente con mayor consumo de recursos presentando picos de consumo.
+* Se procesan 3 solicitudes por minuto con un incremento cada minuto de 3 solicitudes hat llegar a 30 usuarios concurrentes para este ejercicio podemos ver que la aplicacion siempre presto servicio contrario a lo que ocurria anteriormente cuando ya la aplicacion definitivamente no respondio mas.
+* El throughput de nuestra infraestructura es de 32.3 solicitudes por minuto
+* El consumo de recursos esta sobre el 30% en los componentes
+* Porcentaje de error de 6%
 * Con el aumento de request el response aumento.
 
 **Evidencias**
 
-![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/9f429727-e0e4-4b62-8751-af5ba3b0a777)
-![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/329f6ee4-eab6-41fb-a21a-0f948e635a19)
-![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/10586b9a-62eb-477e-8270-444c4da08dcf)
-![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/b5de65df-b74b-474e-a31a-f008c9cfa24f)
-![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/b42b2d15-3844-47ba-84d7-cc9e2213e255)
-![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/1863f855-d44b-42f2-ae3f-a48c83332f57)
-![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/71977d31-cd54-46dd-9d77-3b365ff5f073)
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/f943f906-2b6d-46a4-9762-dd6ee312c467)
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/321156d2-e74f-4e1b-b81c-c13306e43b37)
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/45c620cf-da2a-4222-985d-91b7eb5bc5b0)
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/9037a115-935e-442e-8fe3-f290dbb8c257)
+
 
 ### Herramienta para Pruebas de Carga:
 
