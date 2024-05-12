@@ -119,6 +119,44 @@ Para todas las pruebas a realizar durante la primera iteración, se estableceran
 * Se desarrollarán casos de prueba detallados para cada escenario, cubriendo todas las posibles interacciones y situaciones de uso.
 
 ## Escenario 1
+**Definición del escenerario de prueba:**
+Se realiza una prueba de estres con un numero de usuarios, con esto podemos determinar los tiempos de respuesta de la arquitectura realizada en GCP, inicialmente el entorno tiene 3 instancias por defecto con reglas autoescalado por consumo de CPU para la capa web y worker.
+
+**Métricas a Revisar:**
+
+Tiempo de respuesta
+Elementos procesados
+Comportamiento de las instancias
+
+Datos de Pruebas:
+
+Durante la prueba, se revisa la capacidad de respuesta de las instancias de GCP para responder a la demanda planteada en la prueba.
+
+**Parámetros de Configuración:**
+
+Para la prueba, se utilizarán los siguientes parámetros de configuración en JMeter:
+
+Number concurrency (users): 100
+Ramp Up periodo (seconds): 60
+Loop: 1
+
+**Análisis de resultados:**
+
+* El aplicativo responde adecuadamente a la carga de estres con el planteamiento de escalamientos planteado.
+
+* Nos encontramos con mensajes sin confirmar a medida que las pruebas avanzan, pero se espera que disminuyan a medida que se procesan mensajes ya que aunque la prueba termina el worker continua procesando los mensajes en cola.
+
+* Solamente se identifica una leve aumento de consumo de CPU durante las pruebas ya que la capa Worker sigue procesando adecuadamente de acuerdo a la politica de escalamiento para esta capa.
+
+* El tiempo y capacidad del worker para procesar archivos es adecuada al comportamiento esperado para la arquitectura planteada. Video de 2.8 Mb se procesa en aproximadamento 1 seg procesando entre 2 y 3 videos simultaneamente por la solución.
+
+
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/0fbaaf5d-ee17-4cc1-9a9c-ce52a18bf785)
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/ed9b847a-2b7d-43b5-b059-e7da0891d01c)
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/da16e5ae-58cb-453e-94d2-8e2e5c05075e)
+
+
+
 
 ## Escenario 2
 
