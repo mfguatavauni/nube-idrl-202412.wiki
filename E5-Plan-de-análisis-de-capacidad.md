@@ -121,6 +121,7 @@ Para todas las pruebas a realizar durante la primera iteración, se estableceran
 ## Escenario 1
 **Definición del escenerario de prueba:**
 Se realiza la prueba de carga, con la configuracion del ambiente de la siguiente manera para CloudRun para la capa Web y Worker, base de datos Mysql y Storage en Cloud Storage, con el objetivo de validar el comportamiento de la nueva configuración.
+
 ![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/a63ebf17-8cce-4529-957d-b58f0153c991)
 
 **Parámetros de Configuración:**
