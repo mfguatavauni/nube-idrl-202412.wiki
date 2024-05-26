@@ -119,6 +119,37 @@ Para todas las pruebas a realizar durante la primera iteración, se estableceran
 * Se desarrollarán casos de prueba detallados para cada escenario, cubriendo todas las posibles interacciones y situaciones de uso.
 
 ## Escenario 1
+**Definición del escenerario de prueba:**
+Se realiza la prueba de carga, con la configuracion del ambiente de la siguiente manera para CloudRun para la capa Web y Worker, base de datos Mysql y Storage en Cloud Storage, con el objetivo de validar el comportamiento de la nueva configuración.
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/a63ebf17-8cce-4529-957d-b58f0153c991)
+
+**Parámetros de Configuración:**
+* Target courrency: 30
+* Ramp Up time: 10
+* Ramp Up steps: 10
+* Hold target: 5
+
+**Análisis de resultados:**
+** Web Server: 
+* Se mantiene estable de a acuerdo al aumento de la carga.
+* Uso de memoria 23% promedio.
+* Capacidad de procedamento 0.25 solicitudes por segundo. 
+** Worker:
+* Consistente procesando los topicos durante la prueba.
+** Base de datos:
+* Se mantiene en promedio de uso de CPU 5% durante toda la prueba.
+
+** JMEter
+* La gran mayoría de las solicitudes son exitosas.
+* La estrategia de pub/sub permite atender consistentemente las nuevas solicitudes.
+* Sube la latencia a medida que se atienden más solicitudes.
+* La cpu aumenta consistentemente con el numero de solicitudes, mientras que la base de datos se mantiene, tambien la memoria.
+
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142179438/6c8cc284-38d0-49af-8369-9da70f680414)
+
+
+
+
 
 
 ## Escenario 2
