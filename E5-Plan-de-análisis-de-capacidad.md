@@ -155,6 +155,43 @@ Se realiza la prueba de carga, con la configuracion del ambiente de la siguiente
 
 ## Escenario 2
 
+Definición del escenario de prueba:
+
+En este escenario, se lleva a cabo una prueba de estrés para evaluar la capacidad de respuesta de la arquitectura implementada en Google Cloud Platform (GCP). Se simula una carga de trabajo intensiva con un número específico de usuarios, con el objetivo de analizar los tiempos de respuesta del sistema bajo condiciones de alta demanda.
+
+Métricas a Revisar:
+
+Durante la prueba, se monitorean los siguientes aspectos:
+
+Tiempo de respuesta: Se evalúa el tiempo que tarda el sistema en responder a las solicitudes de los usuarios bajo carga de estrés.
+Elementos procesados: Se registra la cantidad de elementos (en este caso, mensajes) procesados por el sistema durante la prueba.
+Comportamiento de las instancias: Se analiza cómo las instancias de GCP se comportan frente a la carga de trabajo, especialmente en términos de escalabilidad y rendimiento.
+Datos de Pruebas:
+
+La prueba se lleva a cabo con un total de 100 usuarios concurrentes, utilizando JMeter como herramienta de prueba de carga. Cada usuario se incorpora gradualmente durante un periodo de rampa de 60 segundos, y se realiza una única iteración de la prueba.
+
+Análisis de resultados:
+
+Durante la prueba de estrés, se observa que el sistema responde de manera adecuada a la carga generada, cumpliendo con las expectativas establecidas para los escenarios de autoescalado.
+
+Se detectan algunos mensajes sin confirmar a medida que avanza la prueba, lo cual es esperado debido a la naturaleza del procesamiento de mensajes en cola. Se anticipa que este fenómeno disminuirá a medida que se procesen los mensajes en la cola, incluso después de finalizar la prueba.
+
+Se registra un leve aumento en el consumo de CPU durante las pruebas, principalmente en la capa de trabajo. Sin embargo, este aumento se encuentra dentro de los límites esperados y no afecta significativamente el rendimiento del sistema debido a la efectividad de las políticas de autoescalado implementadas.
+
+El tiempo y la capacidad de procesamiento de archivos por parte de la capa de trabajo se mantienen dentro de los parámetros esperados para la arquitectura establecida. Se observa que los videos de tamaño medio, aproximadamente 2.8 MB, se procesan en un tiempo promedio de 1 segundo, con la capacidad de procesar entre 2 y 3 videos simultáneamente según la solución implementada.
+
+Este análisis de resultados proporciona una evaluación satisfactoria del rendimiento y la capacidad de respuesta del sistema bajo condiciones de estrés, validando la eficacia de la arquitectura implementada en GCP. Los hallazgos obtenidos servirán como base para posibles ajustes y optimizaciones futuras, con el objetivo de garantizar un servicio continuo y confiable para los usuarios.
+
+Evidencias:
+
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/192fd839-5ea9-4153-9f52-558d4ff10634)
+
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/9c9ad062-41fc-416f-a8b4-dbd222e54d42)
+
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/4e5d7da3-df4d-4671-9bab-c4c7471ebf45)
+
+![image](https://github.com/mfguatavauni/nube-idrl-202412/assets/142058726/c34ae910-f0f4-467e-926c-3000bd635348)
+
 
 
 ### Herramienta para Pruebas de Carga:
